@@ -1,0 +1,40 @@
+echo first command in client
+echo first command in client
+echo first command in client
+pwd
+echo second t command in client
+echo works well?
+exit
+exit
+exit
+exit
+echo I just modified the server I hope this is okay
+echo echo I just modified the server I hope this is okay
+exit
+echo please work
+echo echo please work
+exit
+exit
+echo nice
+echo works
+echo w
+echow
+pwd
+pwd > echo
+pwd | echo
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+cat dateOut.txt
+echo y a y
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+echo he lo
+prompt '
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+echo he lo
+exit

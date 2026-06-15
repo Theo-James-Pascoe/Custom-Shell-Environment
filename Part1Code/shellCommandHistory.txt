@@ -1,0 +1,536 @@
+echo first ever command
+exit
+history
+history
+echo command 5
+history
+echo 5 > output.txt
+echo > text.txt
+echo < text.txt
+pwd > redirectedOutput.txt
+pwd
+echo in terminal
+pwd
+exit
+pwd > testOutput.txt
+pwd
+pwd > redirectedOutput.txt
+pwd
+pwd > out.txt
+pwd > output.txt
+pwd > pleaswork.txt
+pwd
+pwd > pleasework.txt
+pwd
+pwd > workthistime.txt
+pwd
+echo it worked this time
+echo < redirectedOutput.txt
+echo hello
+echo Hello > hello.txt
+pwd > pwdOut.txt
+
+
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+echo > echoOut.txt
+pwd > pwdOut.txt
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+echo hello
+pwd > pwdOut.txt
+pwd
+echo < pwdOut.txt
+echo hello
+echo < pwdOut.txt
+echo hello > hello.txt
+echo < pwdOut.txt
+cat < pwdOut.txt
+cd ./
+pwd
+cd ../
+wc -l < pwdOut.txt
+wc -w < pwdOut.txt
+cat doesntexist 2> error.txt
+ps -a 2> error.txt
+ps -a 2> error.txt
+ps -a 2> error.txt
+pwd 2> error.txt
+pwd 2> error.txt
+echo hello
+pwd
+history
+ls
+echo hello
+pwd
+pwd
+pwd
+pwd
+pwd
+[A[A[A[A[A[B[B[B[B[B[A[A[A[A[A[A[B[B[B[B[D[D[D[C[C[C
+[A[A[A[A[A[B[B[B[B[B[A[A[A[A[A[A[B[B[B[B[D[D[D[C[C[C
+pwd
+pwd
+[A[A[B[D[C[D[A[B[C[D[C[D[C
+[A[A[B[D[C[D[A[B[C[D[C[D[C
+
+
+
+pwd
+pwd
+echo hello
+echo hello
+pwd
+pwd
+pwd
+pwd
+pwd
+pwd
+history
+history
+history
+history
+pwd
+pwd
+echo test
+echo test
+pwd
+pwd
+pwd
+pwd
+history
+history
+echo happy
+echo happy
+echo hello
+echo hello
+history
+history
+pwd
+pwd
+history
+history
+pwd
+pwd
+echo hello
+echo hello
+pwd
+pwd
+
+history
+history
+ls -l
+ls -l
+echo happy
+echo happy
+echo happy
+echo happy
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+exit
+exit
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+echo hello
+prompt john$
+prompt john$
+pwd
+pwd
+cd Builtins
+cd Builtins
+pwd
+pwd
+exit
+exit
+history
+history
+!!
+!!
+
+
+
+test
+cat pwdOut.txt
+date > pwdOut.txt
+cat pwdOut.txt
+exit
+date | cat
+pwd > pwdOut.txt
+cat pwdOut.txt
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat dateOut.txt
+pwd | cat > dateOut.txt
+pwd | cat dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd > pwdOutput.txt
+pwd > pwdOutput.txt
+echo hello > echoOutput.txt
+echo hello > echoOutput.txt
+echo < pwdOutput.txt
+echo < pwdOutput.txt
+cat < pwdOutput.txt
+cat < pwdOutput.txt
+echo < pwdOutput.txt
+echo < pwdOutput.txt
+ls /xxxx 2> error.txt
+ls /xxxx 2> error.txt
+ls -lt
+ls -lt
+clear
+clear
+ls -lt | echo
+ls -lt | echo
+clear
+clear
+sleep 20 & ls
+sleep 20 & ls
+sleep 20 & ls -l
+sleep 20 & ls -l
+clear
+clear
+sleep 20 & ls -l
+sleep 20 & ls -l
+sleep 20 & ls
+sleep 20 & ls
+sleep 20 & ls -l
+sleep 20 & ls -l
+clear
+clear
+sleep 20 & ls
+sleep 20 & ls
+clear
+clear
+sleep 20 ls -l
+sleep 20 ls -l
+clear
+clear
+sleep 20 & ls -l
+sleep 20 & ls -l
+sleep 20 & ls
+sleep 20 & ls
+sleep 20 & ls -l
+sleep 20 & ls -l
+sleep 20 & ls
+sleep 20 & ls
+sleep 20 & ls -l
+sleep 20 & ls -l
+sleep 20 ; ls -l
+sleep 20 ; ls -l
+exit
+exit
+
+t
+t
+t
+t
+
+
+ec
+ec
+hel
+hel
+he
+he
+h
+h
+He
+He
+He
+He
+he
+he
+he
+he
+helo
+helo
+helo
+helo
+
+hello
+hello
+helo
+helo
+echo hello
+echo hello
+tes
+tes
+t
+t
+e
+e
+s
+s
+u
+u
+i
+k
+hello
+!!
+!!
+!100
+!1
+!!
+!50
+!!
+helo
+helo
+helo
+apple
+apple
+apple
+ls -lt | echo
+echo hello
+pwd
+exit
+pwd
+pwd > bang.txt
+echo first ever command
+ls -lt | echo
+pwd > bang.txt
+history
+history
+ls
+echo b
+pwd
+echo pwd
+pwd
+ls
+echo ls pwd exit
+history
+exit
+pwd
+echo pwd
+echo echo first ever command
+echo pwd
+pwd
+echo pwd
+ls *c
+ls *.c
+ls *.c
+ls ?.c
+ls inputHandler.?
+ls *c
+ls command.?
+ls token.?
+ls *c
+ls *.c
+ls *.c
+ls *.c
+ls *.c
+ls command.?
+ls *.c
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls *.c
+ls command.?
+ls command.?
+ls command.?
+ls *.c
+ls command.?
+exit
+ls command.*
+ls command.*
+echo ls command.*
+echo echo first ever command
+echo ls command.*
+ls comman*
+echo ls comman*
+exit
+echo hello
+echo echo hello
+ls command.?
+ls com*
+ls m*
+echo hello
+echo echo hello
+ls *.c
+ls command.?
+echo hello
+echo echo hello
+ls command.*
+ls com*
+ls command.?
+sleep 5 ; echo done
+echo hello
+echo echo hello
+echo first ever command
+pw
+pwd
+echo pwd
+pwd
+pwd
+echo first ever command
+pwd
+echo pwd
+cd
+prompt 
+prompt
+ptompt ""
+prompt ""
+prompt
+pwd a
+pwd
+pwd a
+pwd
+pwd
+echo pwd
+echo first ever command
+pwd
+echo pwd
+pwd
+pwd
+echo pwd
+echo first ever command
+echo echo first ever command
+echo pwd
+echo hello
+echo hello
+exit
+echo hello
+ls command.?
+ls comman*
+pwd
+pwd
+echo pwd
+echo ls comman*
+echo echo first ever command
+echo hello
+echo hello
+echo ls comman*
+echo h llo
+helo 
+hel o 
+he llo
+echo he a
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+cat dateOut.txt
+echo tes t
+echo te t
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+exit
+cat dateOut.txt
+date | cat > dateOut.txt
+cat dateOut.txt
+pwd | cat > dateOut.txt
+echo he l o
+pwd | echo
